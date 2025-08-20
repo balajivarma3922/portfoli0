@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bathula Balaji Varma — Portfolio</title>
+  <meta name="description" content="Portfolio of Bathula Balaji Varma — Machine Learning & Cybersecurity." />
+  <meta name="theme-color" content="#0ea5e9" />
+  <meta property="og:title" content="Bathula Balaji Varma — Portfolio" />
+  <meta property="og:description" content="ML intern at BIST Technology (2023) and Cybersecurity intern at Tega (2025)." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E🤖%3C/text%3E%3C/svg%3E">
+  <style>
+    :root{
+      --bg: #0b1324;
+      --panel: #0f172a;
+      --text: #e2e8f0;
+      --muted:#94a3b8;
+      --brand:#38bdf8;
+      --accent:#22d3ee;
+      --ring: rgba(56,189,248,.4);
+    }
+    :root.light{
+      --bg: #f8fafc;
+      --panel:#ffffff;
+      --text:#0f172a;
+      --muted:#475569;
+      --brand:#0284c7;
+      --accent:#06b6d4;
+      --ring: rgba(2,132,199,.25);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Noto Sans", "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 600px at 80% -10%, rgba(56,189,248,.15), transparent 60%),
+                  radial-gradient(900px 500px at -10% 10%, rgba(34,211,238,.12), transparent 60%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    a{color:var(--brand); text-decoration:none}
+    a:hover{ text-decoration:underline; }
+    .wrap{ max-width: 980px; margin: 0 auto; padding: 32px 20px 100px }
+    header.nav{
+      position:sticky; top:0; backdrop-filter: blur(8px); background: color-mix(in srgb, var(--bg) 80%, transparent);
+      border-bottom:1px solid color-mix(in srgb, var(--text) 8%, transparent); z-index:10
+    }
+    .nav-inner{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 20px; max-width:980px; margin:0 auto}
+    .logo{display:flex; align-items:center; gap:10px; font-weight:700}
+    .logo .dot{width:10px; height:10px; border-radius:50%; background:linear-gradient(135deg,var(--brand),var(--accent)); box-shadow:0 0 0 4px var(--ring)}
+    .nav a{opacity:.9}
+    .nav-links{display:flex; gap:16px; flex-wrap:wrap}
+    .btn{display:inline-flex; align-items:center; gap:8px; padding:10px 14px; border-radius:14px; background:linear-gradient(180deg, color-mix(in srgb, var(--panel) 80%, transparent), var(--panel)); border:1px solid color-mix(in srgb, var(--text) 10%, transparent); color:var(--text)}
+    .btn:hover{box-shadow:0 8px 24px -8px var(--ring)}
+    .btn-ghost{background:transparent; border:1px dashed color-mix(in srgb, var(--text) 18%, transparent)}
+    .btn-primary{background:linear-gradient(135deg,var(--brand),var(--accent)); border:0; color:#081018}
+    .hero{ display:grid; grid-template-columns: 1.2fr .8fr; gap:26px; align-items:center; padding:36px 0 10px }
+    .hero h1{ font-size: clamp(28px, 3.2vw + 10px, 44px); line-height:1.15; margin: 0 0 10px }
+    .hero p{ margin:0 0 18px; color:var(--muted) }
+    .card{ background: var(--panel); border:1px solid color-mix(in srgb, var(--text) 10%, transparent); border-radius:22px; padding:22px; box-shadow: 0 20px 50px -30px var(--ring)}
+    .grid{ display:grid; gap:18px }
+    .grid.cols-2{ grid-template-columns: repeat(2, minmax(0,1fr)) }
+    .grid.cols-3{ grid-template-columns: repeat(3, minmax(0,1fr)) }
+    @media (max-width: 860px){
+      .hero{ grid-template-columns: 1fr; }
+      .grid.cols-2, .grid.cols-3{ grid-template-columns: 1fr }
+    }
+    h2{ font-size: 22px; margin: 0 0 12px }
+    h3{ font-size: 18px; margin: 0 0 8px }
+    .pill{ display:inline-block; padding:6px 10px; border-radius:999px; border:1px solid color-mix(in srgb, var(--text) 12%, transparent); color:var(--muted); font-size:13px }
+    .list{ margin:0; padding-left:18px }
+    .list li{ margin:6px 0 }
+    .kpis{ display:flex; gap:10px; flex-wrap:wrap }
+    .kpi{ flex:1 1 140px; text-align:center; padding:14px; border-radius:16px; border:1px solid color-mix(in srgb, var(--text) 10%, transparent); background: color-mix(in srgb, var(--panel) 90%, transparent) }
+    .kpi .v{ font-size:20px; font-weight:700 }
+    footer{ margin-top:40px; color:var(--muted); text-align:center }
+    .sr{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0 }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="logo"><span class="dot" aria-hidden="true"></span> <span>Balaji Varma</span></div>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#certs">Certifications</a>
+        <a href="#skills">Skills</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-ghost" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">🌓</button>
+        <a class="btn btn-primary" href="mailto:bpadma024@gmail.com">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <span class="pill">Machine Learning • Cybersecurity</span>
+        <h1>Bathula Balaji Varma</h1>
+        <p>Passionate about building intelligent systems and enhancing digital security. Eager to contribute technical expertise and problem-solving skills in a dynamic tech‑driven environment.</p>
+        <div class="kpis" aria-label="Quick facts">
+          <div class="kpi"><div class="v">Vijayawada</div><div class="k">521456</div></div>
+          <a class="kpi" href="tel:+919346564787"><div class="v">Phone</div><div class="k">+91 93465 64787</div></a>
+          <a class="kpi" href="mailto:bpadma024@gmail.com"><div class="v">Email</div><div class="k">bpadma024@gmail.com</div></a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Professional Summary</h3>
+        <p>Skilled in Python, data preprocessing, ML algorithms, and cybersecurity tools. Hands-on experience developing predictive models and analyzing datasets for intelligent decision-making. Highly motivated to contribute to innovative AI or cybersecurity-driven environments with a commitment to continuous learning and growth.</p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px">
+          <button class="btn" onclick="window.print()">⬇️ Download / Print PDF</button>
+          <a class="btn" href="#skills">View Skills</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="grid cols-2" aria-label="Internships and Projects">
+      <article class="card">
+        <h2>Internships & Projects</h2>
+        <h3>Machine Learning Intern — BIST Technology <span class="pill">2023</span></h3>
+        <ul class="list">
+          <li>Developed predictive models to support intelligent decision‑making.</li>
+          <li>Performed data preprocessing, analysis, and feature engineering.</li>
+          <li>Evaluated ML algorithms and model performance on real‑world datasets.</li>
+        </ul>
+        <hr style="border:0; border-top:1px solid color-mix(in srgb, var(--text) 10%, transparent); margin:14px 0">
+        <h3>Cybersecurity Intern — Tega (Sand Space Technologies) <span class="pill">2025</span></h3>
+        <ul class="list">
+          <li>Explored digital security frameworks and ethical practices.</li>
+          <li>Worked with cybersecurity tools to analyze vulnerabilities and strengthen defenses.</li>
+          <li>Contributed to projects combining AI and cybersecurity.</li>
+        </ul>
+      </article>
+
+      <aside class="card" id="about">
+        <h2>Contact</h2>
+        <p>Vijayawada, 521456</p>
+        <p><a href="tel:+919346564787">+91 93465 64787</a></p>
+        <p><a href="mailto:bpadma024@gmail.com">bpadma024@gmail.com</a></p>
+        <div style="height:10px"></div>
+        <h2>Focus</h2>
+        <ul class="list">
+          <li>Machine Learning</li>
+          <li>AI for Security</li>
+          <li>Cybersecurity</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="education" class="grid cols-2" aria-label="Academics">
+      <article class="card">
+        <h2>Academic History</h2>
+        <h3>B.Sc. in Computer Engineering (Artificial Intelligence) — MVR College of Engineering and Technology</h3>
+        <p><span class="pill">2022 – 2026</span> • GPA: <strong>8.4 (up to 4‑1)</strong></p>
+        <h3>Intermediate — Sri Chaitanya College</h3>
+        <p><span class="pill">2020 – 2022</span> • Percentage: <strong>80%</strong></p>
+        <h3>Chaitanya Bharathi Innovative School</h3>
+        <p><span class="pill">2019 – 2020</span> • GPA: <strong>10.0</strong></p>
+      </article>
+      <article class="card" id="certs">
+        <h2>Certifications</h2>
+        <ul class="list">
+          <li><strong>Machine Learning</strong> — BIST Technologies (2023)</li>
+          <li><strong>Cybersecurity Moderation</strong> — HP Life (2024)</li>
+          <li><strong>Cyber Security Internship</strong> — Tega (Sand Space Technologies) (2025)</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="skills" class="card" aria-label="Skills">
+      <h2>Skills</h2>
+      <div class="grid cols-3">
+        <div>
+          <h3>Programming & Tools</h3>
+          <ul class="list">
+            <li>Python, Pandas, NumPy, scikit‑learn</li>
+            <li>Git & GitHub, Jupyter</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Machine Learning</h3>
+          <ul class="list">
+            <li>Model development & evaluation</li>
+            <li>Data preprocessing & feature engineering</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Cybersecurity</h3>
+          <ul class="list">
+            <li>Vulnerability assessment</li>
+            <li>Security frameworks & ethical practices</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Bathula Balaji Varma · Made with plain HTML & CSS · <a href="#" id="toTop">Back to top ↑</a></p>
+    </footer>
+  </main>
+
+  <script>
+    // Persisted theme toggle
+    const root = document.documentElement;
+    const themeBtn = document.getElementById('themeBtn');
+    const saved = localStorage.getItem('theme');
+    if(saved === 'light'){ root.classList.add('light'); }
+    themeBtn.addEventListener('click', () => {
+      root.classList.toggle('light');
+      localStorage.setItem('theme', root.classList.contains('light') ? 'light' : 'dark');
+    });
+
+    // Smooth back to top
+    document.getElementById('toTop').addEventListener('click', (e) => {
+      e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Respect prefers-color-scheme on first visit
+    if(!saved){
+      const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+      if(prefersLight) root.classList.add('light');
+    }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bathula Balaji Varma",
+    "address": {"@type": "PostalAddress", "addressLocality": "Vijayawada", "postalCode": "521456", "addressCountry": "IN"},
+    "email": "mailto:bpadma024@gmail.com",
+    "telephone": "+91-9346564787",
+    "alumniOf": [{"@type": "CollegeOrUniversity", "name": "MVR College of Engineering and Technology"}],
+    "knowsAbout": ["Machine Learning", "Cybersecurity", "Python", "Data Preprocessing", "AI"],
+    "hasCredential": [
+      {"@type": "EducationalOccupationalCredential", "name": "Machine Learning — BIST Technologies", "validFor": "P1Y", "issuedOn": "2023"},
+      {"@type": "EducationalOccupationalCredential", "name": "Cybersecurity Moderation — HP Life", "issuedOn": "2024"}
+    ]
+  }
+  </script>
+</body>
+</html>
